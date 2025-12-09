@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Kevin Lara - BSIT Student & Aspiring Developer">
+    <title>Kevin Lara - BSIT Student & Developer</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">Kevin Lara</a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+                <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+                <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+                <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+                <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <p class="hero-greeting">Hello, I'm</p>
+                <h1 class="hero-title">Kevin Lara</h1>
+                <p class="hero-subtitle">BSIT Student & Aspiring Developer</p>
+                <p class="hero-description">
+                    I'm a passionate IT student crafting digital experiences through code. I blend creativity with technical skills to build modern web applications that solve real-world problems.
+                </p>
+                <a href="#projects" class="cta-button">View My Work</a>
+            </div>
+            <div class="hero-decoration">
+                <div class="circle circle-1"></div>
+                <div class="circle circle-2"></div>
+                <div class="circle circle-3"></div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">01</span>
+                <h2 class="section-title">About Me</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <img src="kevin-profile.jpg" alt="Kevin Lara" class="profile-photo">
+                    </div>
+                </div>
+                <div class="about-text">
+                    <p class="about-paragraph">
+                        I'm Kevin Lara, a 23-year-old BSIT student living in Davao City. Currently pursuing my degree at St. John Paul II College of Davao, I'm deeply passionate about technology and its potential to transform ideas into reality.
+                    </p>
+                    <p class="about-paragraph">
+                        My journey in web development began during my studies, where I discovered the perfect intersection of creativity and logic. I thrive on continuous learning and staying updated with the latest technologies and design trends.
+                    </p>
+                    <p class="about-paragraph">
+                        When I'm not coding, you'll find me exploring new design systems, contributing to open-source projects, or experimenting with new frameworks and tools.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">02</span>
+                <h2 class="section-title">Skills & Technologies</h2>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3 class="category-title">Programming & Web Development</h3>
+                    <div class="skill-pills">
+                        <span class="skill-pill">HTML5</span>
+                        <span class="skill-pill">CSS3</span>
+                        <span class="skill-pill">JavaScript</span>
+                        <span class="skill-pill">PHP</span>
+                        <span class="skill-pill">Python</span>
+                        <span class="skill-pill">Java</span>
+                        <span class="skill-pill">MySQL</span>
+                        <span class="skill-pill">Responsive Design</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 class="category-title">Tools & Technologies</h3>
+                    <div class="skill-pills">
+                        <span class="skill-pill">Git & GitHub</span>
+                        <span class="skill-pill">VS Code</span>
+                        <span class="skill-pill">Figma</span>
+                        <span class="skill-pill">Bootstrap</span>
+                        <span class="skill-pill">Node.js</span>
+                        <span class="skill-pill">Chrome DevTools</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 class="category-title">IT Fundamentals</h3>
+                    <div class="skill-pills">
+                        <span class="skill-pill">Database Management</span>
+                        <span class="skill-pill">System Analysis</span>
+                        <span class="skill-pill">Network Basics</span>
+                        <span class="skill-pill">Software Testing</span>
+                        <span class="skill-pill">Problem Solving</span>
+                        <span class="skill-pill">Agile Methodology</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">03</span>
+                <h2 class="section-title">Featured Project</h2>
+            </div>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <article class="project-card">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+                                <rect width="400" height="300" fill="#f0f0f0"/>
+                                <rect x="50" y="50" width="300" height="40" fill="#d0d0d0"/>
+                                <rect x="50" y="110" width="200" height="20" fill="#e0e0e0"/>
+                                <rect x="50" y="150" width="250" height="20" fill="#e0e0e0"/>
+                                <circle cx="320" cy="220" r="40" fill="#d0d0d0"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">My Portfolio Website</h3>
+                        <p class="project-description">
+                            A personal portfolio website showcasing my skills, projects, and journey as a BSIT student. Built with clean code and modern design principles.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag">JavaScript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">View Demo →</a>
+                            <a href="https://github.com/larak0203" target="_blank" class="project-link">View Code →</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">04</span>
+                <h2 class="section-title">Get In Touch</h2>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <p class="contact-text">
+                        I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision. Feel free to reach out!
+                    </p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <s
+                            pan class="contact-label">Email</span>
+                            <a href="/cdn-cgi/l/email-protection#cda1acbfaca6fffff8ff8daaa0aca4a1e3aea2a0" class="contact-value"><span class="__cf_email__" data-cfemail="e38f82918288d1d1d6d1a3848e828a8fcd808c8e">[email&#160;protected]</span></a>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-label">Location</span>
+                            <span class="contact-value">Davao City, Philippines</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-label">GitHub</span>
+                            <a href="https://github.com/larak0203" target="_blank" class="contact-value">github.com/larak0203</a>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-button">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-text">© 2024 Kevin Lara. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="https://github.com/larak0203" target="_blank" class="footer-link">GitHub</a>
+                <a href="/cdn-cgi/l/email-protecti
